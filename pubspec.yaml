@@ -1,0 +1,68 @@
+name: my_crypto_vault
+description: "MyCryptoVault – A secure, multi-chain personal crypto wallet."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  bloc_concurrency: ^0.2.5
+  equatable: ^2.0.5
+
+  # Dependency injection
+  get_it: ^8.0.2
+
+  # Security & storage
+  flutter_secure_storage: ^9.2.2
+  local_auth: ^2.3.0
+  crypto: ^3.0.6
+  encrypt: ^5.0.3
+  pointycastle: ^3.9.1
+
+  # Local database (no code-gen, manual adapters)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Blockchain
+  web3dart: ^2.7.3
+  bip39: ^1.0.6
+  bip32: ^2.0.0
+  hex: ^0.2.0
+
+  # Networking
+  dio: ^5.7.0
+  http: ^1.2.0
+  web_socket_channel: ^3.0.0
+
+  # UI
+  fl_chart: ^0.69.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.2
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+
+  # Utils
+  intl: ^0.20.2
+  logger: ^2.4.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
